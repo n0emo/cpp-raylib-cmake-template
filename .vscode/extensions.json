@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "kylinideteam.cmake-intellisence",
+        "ms-vscode.cmake-tools",
+        "xaver.clang-format",
+        "llvm-vs-code-extensions.vscode-clangd"
+    ]
+}
